@@ -6,11 +6,22 @@
     <title>Money Finance</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <div id="container">
         <div id="grafico">
             <h2>Gastos</h2>
+            <div>
+                <canvas id="meuGrafico"></canvas>
+                <select id="Categoria">Categorias
+                    <option value="moradia">Moradia</option>
+                    <option value="alimentacao">Alimentação</option>
+                    <option value="transporte">Transporte</option>
+                    <option value="lazer">Lazer</option>
+                    <option value="outros">Outros</option>
+                </select>
+            </div>
         </div>
         <div id="cofre">
             <h2>teste</h2>

@@ -1,15 +1,15 @@
-.container{
+#container{
     display:flex;
     flex-direction: row;
     gap:15px;
     align-items: stretch;
 }
-.grafico{
-    display:flex;
+#grafico{
+    width: 250px;
 }
-.cofre{
-    display:flex;
+#cofre{
+    flex:1;
 }
-.perfil{
-    display:flex;
+#perfil{
+    width: 150px;
 }
