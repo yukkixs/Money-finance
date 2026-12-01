@@ -13,3 +13,13 @@
 #perfil{
     width: 150px;
 }
+#categoria{
+    border-radius: 80px;
+}
+#descricao{
+    border-radius: 8px;
+    
+}
+#entre{
+    padding-top: 6px;
+}

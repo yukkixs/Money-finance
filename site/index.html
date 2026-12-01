@@ -14,13 +14,24 @@
             <h2>Gastos</h2>
             <div>
                 <canvas id="meuGrafico"></canvas>
-                <select id="Categoria">Categorias
-                    <option value="moradia">Moradia</option>
-                    <option value="alimentacao">Alimentação</option>
-                    <option value="transporte">Transporte</option>
-                    <option value="lazer">Lazer</option>
-                    <option value="outros">Outros</option>
-                </select>
+                <div id="caixa">
+                    <label>Despesas</label>
+                    <select id="Categoria">Categorias
+                        <option value="moradia">Moradia</option>
+                        <option value="alimentacao">Alimentação</option>
+                        <option value="transporte">Transporte</option>
+                        <option value="lazer">Lazer</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                    <div id="entre">
+
+                        <input
+                        type="text"
+                        id="descricao"
+                        placeholder="Descrição das Despesas...">
+                        <button id="but">+</button>
+                    </div>
+                </div>
             </div>
         </div>
         <div id="cofre">
